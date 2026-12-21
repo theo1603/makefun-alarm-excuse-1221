@@ -3,15 +3,17 @@
 
 Revision note: the first draft explained the whole false-awakening
 ("set my alarm for 7, then dreamed..."), which spent words on setup.
-The final line starts at the alarm itself, keeps the believable
-showered-and-commuted detail, and saves the punchline for the end:
-the brain clocked in, the body never left bed.
+Tightening "I heard my alarm, dreamed I..." to "my alarm rang,
+I dreamed I..." starts the line in motion, and one concrete detail
+-- made coffee, between showering and commuting -- makes the dream
+morning feel actually lived rather than summarised. The punchline
+stays last: the brain clocked in, the body never left bed.
 """
 
 import os
 
 LINE = (
-    "Sorry, I heard my alarm, dreamed I got up, showered, and commuted. "
+    "Sorry, my alarm rang, I dreamed I got up, showered, made coffee, and commuted. "
     "My brain clocked in without me."
 )
 
